@@ -18,8 +18,13 @@ function CardProduto({ produto, adicionar }) {
           </span>
         )}
 
-
         <h3 className="card-produto__title">{produto.nome}</h3>
+
+        {produto.cor && (
+          <p className="card-produto__color">
+            Cor: {produto.cor}
+          </p>
+        )}
 
         {produto.precoAntes > 0 && (
           <p className="card-produto__old-price">

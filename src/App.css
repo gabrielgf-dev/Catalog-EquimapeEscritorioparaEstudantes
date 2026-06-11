@@ -350,3 +350,9 @@ button:disabled {
   font-size: 0.8rem;
   color: #777;
 }
+
+.card-produto__color {
+  margin: 0 0 10px;
+  font-size: 0.9rem;
+  color: #555;
+}

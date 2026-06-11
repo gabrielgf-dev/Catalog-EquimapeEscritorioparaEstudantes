@@ -12,6 +12,7 @@ const produtos = [
   {
     id: 9533,
     nome: "Gaveteiro Móvel com Rodinha e Chave",
+    cor: "",
     precoAntes: 0.0,
     preco: 571.0,
     desconto: 0,
@@ -22,6 +23,7 @@ const produtos = [
   {
     id: 9531,
     nome: "Gaveteiro Móvel com Rodinha e Chave",
+    cor: "",
     precoAntes: 0.0,
     preco: 571.0,
     desconto: 0,
@@ -32,6 +34,7 @@ const produtos = [
   {
     id: 9532,
     nome: "Gaveteiro Móvel com Rodinha e Chave",
+    cor: "",
     precoAntes: 0.0,
     preco: 571.0,
     desconto: 0,
@@ -42,6 +45,7 @@ const produtos = [
   {
     id: 9519,
     nome: "Mesa 1,50 m",
+    cor: "",
     precoAntes: 0.0,
     preco: 569.0,
     desconto: 0,
@@ -52,6 +56,7 @@ const produtos = [
   {
     id: 9524,
     nome: "Mesa 1,50 m",
+    cor: "",
     precoAntes: 0.0,
     preco: 569.0,
     desconto: 0,
@@ -62,6 +67,7 @@ const produtos = [
   {
     id: 9525,
     nome: "Mesa 1,50 m",
+    cor: "",
     precoAntes: 0.0,
     preco: 569.0,
     desconto: 0,
@@ -70,8 +76,9 @@ const produtos = [
     imagem: `${import.meta.env.BASE_URL}fotos/9525.png`,
   },
   {
-    id: 9518,
+    id: 9518/9530,
     nome: "Mesa 1,20 m com Gaveteiro",
+    cor: "",
     precoAntes: 0.0,
     preco: 571.0,
     desconto: 0,
@@ -82,6 +89,7 @@ const produtos = [
   {
     id: 9523,
     nome: "Gaveteiro Móvel com Rodinha e Chave",
+    cor: "",
     precoAntes: 0.0,
     preco: 571.0,
     desconto: 0,
@@ -90,173 +98,171 @@ const produtos = [
     imagem: `${import.meta.env.BASE_URL}fotos/9523.png`,
   },
   {
-  id: 9474,
-  nome: "Cadeira Ergonômica Executiva",
-  precoAntes: 1076.0,
-  preco: 860.0,
-  desconto: 20,
-  disponivel: true,
-  descricao:
-    "Cadeira executiva ergonômica com encosto em tela cinza, assento laranja em poliéster e braços com regulagem de altura. Mais conforto para estudos, trabalho e rotina diária. Garantia de 06 anos pelo fabricante.",
-  imagem: `${import.meta.env.BASE_URL}fotos/9474.png`,
-},
+    id: 9474,
+    nome: "Cadeira Ergonômica Executiva",
+    cor: "Cinza com assento laranja",
+    precoAntes: 1076.0,
+    preco: 860.0,
+    desconto: 20,
+    disponivel: true,
+    descricao: "Cadeira executiva ergonômica com encosto em tela cinza, assento laranja em poliéster e braços com regulagem de altura. Mais conforto para estudos, trabalho e rotina diária. Garantia de 06 anos pelo fabricante.",
+    imagem: `${import.meta.env.BASE_URL}fotos/9474.png`,
+  },
+  {
+    id: 9472,
+    nome: "Cadeira Ergonômica Executiva",
+    cor: "Cinza com assento terracota",
+    precoAntes: 1076.0,
+    preco: 860.0,
+    desconto: 20,
+    disponivel: true,
+    descricao: "Cadeira executiva ergonômica com encosto em tela cinza, assento terracota em vinil e braços com regulagem de altura. Conforto e praticidade para home office e estudos. Garantia de 06 anos pelo fabricante.",
+    imagem: `${import.meta.env.BASE_URL}fotos/9472.png`,
+  },
+  {
+    id: 9331,
+    nome: "Cadeira Ergonômica Executiva",
+    cor: "Cinza com assento azul médio",
+    precoAntes: 1076.0,
+    preco: 860.0,
+    desconto: 20,
+    disponivel: true,
+    descricao: "Cadeira executiva ergonômica com encosto em tela cinza, assento azul médio em poliéster e braços com regulagem de altura. Ideal para longos períodos de uso com mais conforto. Garantia de 06 anos pelo fabricante.",
+    imagem: `${import.meta.env.BASE_URL}fotos/9331.png`,
+  },
+  {
+    id: 9475,
+    nome: "Cadeira Ergonômica Executiva",
+    cor: "Preta com assento azul",
+    precoAntes: 965.0,
+    preco: 775.0,
+    desconto: 20,
+    disponivel: true,
+    descricao: "Cadeira executiva ergonômica com encosto em tela preta, assento azul em vinil e braços com regulagem de altura. Mais conforto e estilo para sua rotina. Garantia de 06 anos pelo fabricante.",
+    imagem: `${import.meta.env.BASE_URL}fotos/9475.png`,
+  },
+  {
+    id: 9329,
+    nome: "Cadeira Ergonômica Executiva",
+    cor: "Cinza com assento cinza",
+    precoAntes: 965.0,
+    preco: 775.0,
+    desconto: 20,
+    disponivel: true,
+    descricao: "Cadeira executiva ergonômica com encosto em tela cinza, assento cinza em vinil e braços com regulagem de altura. Ideal para estudos, escritório e home office. Garantia de 06 anos pelo fabricante.",
+    imagem: `${import.meta.env.BASE_URL}fotos/9329.png`,
+  },
+  {
+    id: 8365,
+    nome: "Cadeira Ergonômica Executiva",
+    cor: "Preta com assento preto",
+    precoAntes: 965.0,
+    preco: 775.0,
+    desconto: 20,
+    disponivel: true,
+    descricao: "Cadeira executiva ergonômica com encosto em tela preta, assento preto em vinil e braços com regulagem de altura. Modelo versátil e confortável para o dia a dia. Garantia de 06 anos pelo fabricante.",
+    imagem: `${import.meta.env.BASE_URL}fotos/8365.png`,
+  },
+  {
+    id: 9336,
+    nome: "Cadeira Executiva Reclinável",
+    cor: "Cinza com assento cinza",
+    precoAntes: 1366.0,
+    preco: 1093.0,
+    desconto: 20,
+    disponivel: true,
+    descricao: "Cadeira executiva ergonômica com encosto em tela cinza, sistema de reclinação, regulagem de altura e braços ajustáveis. Mais conforto para longas horas de uso. Garantia de 06 anos pelo fabricante.",
+    imagem: `${import.meta.env.BASE_URL}fotos/9336.png`,
+  },
+  {
+    id: 83,
+    nome: "Cadeira Executiva Reclinável",
+    cor: "Preta com assento preto",
+    precoAntes: 1365.0,
+    preco: 1093.0,
+    desconto: 20,
+    disponivel: true,
+    descricao: "Cadeira executiva ergonômica com encosto em tela preta, sistema de reclinação, regulagem de altura e braços ajustáveis. Conforto premium para estudos e trabalho. Garantia de 06 anos pelo fabricante.",
+    imagem: `${import.meta.env.BASE_URL}fotos/83.png`,
+  },
 
-{
-  id: 9472,
-  nome: "Cadeira Ergonômica Executiva",
-  precoAntes: 1076.0,
-  preco: 860.0,
-  desconto: 20,
-  disponivel: true,
-  descricao:
-    "Cadeira executiva ergonômica com encosto em tela cinza, assento terracota em vinil e braços com regulagem de altura. Conforto e praticidade para home office e estudos. Garantia de 06 anos pelo fabricante.",
-  imagem: `${import.meta.env.BASE_URL}fotos/9472.png`,
-},
+  // SLOT VAZIO 1
+  {
+    id: 0,
+    nome: "",
+    cor: "",
+    precoAntes: 0,
+    preco: 0,
+    desconto: 0,
+    disponivel: false,
+    descricao: "",
+    imagem: "",
+  },
 
-{
-  id: 9331,
-  nome: "Cadeira Ergonômica Executiva",
-  precoAntes: 1076.0,
-  preco: 860.0,
-  desconto: 20,
-  disponivel: true,
-  descricao:
-    "Cadeira executiva ergonômica com encosto em tela cinza, assento azul médio em poliéster e braços com regulagem de altura. Ideal para longos períodos de uso com mais conforto. Garantia de 06 anos pelo fabricante.",
-  imagem: `${import.meta.env.BASE_URL}fotos/9331.png`,
-},
+  // SLOT VAZIO 2
+  {
+    id: 0,
+    nome: "",
+    cor: "",
+    precoAntes: 0,
+    preco: 0,
+    desconto: 0,
+    disponivel: false,
+    descricao: "",
+    imagem: "",
+  },
 
-{
-  id: 9475,
-  nome: "Cadeira Ergonômica Executiva",
-  precoAntes: 965.0,
-  preco: 775.0,
-  desconto: 20,
-  disponivel: true,
-  descricao:
-    "Cadeira executiva ergonômica com encosto em tela preta, assento azul em vinil e braços com regulagem de altura. Mais conforto e estilo para sua rotina. Garantia de 06 anos pelo fabricante.",
-  imagem: `${import.meta.env.BASE_URL}fotos/9475.png`,
-},
+  // SLOT VAZIO 3
+  {
+    id: 0,
+    nome: "",
+    cor: "",
+    precoAntes: 0,
+    preco: 0,
+    desconto: 0,
+    disponivel: false,
+    descricao: "",
+    imagem: "",
+  },
 
-{
-  id: 9329,
-  nome: "Cadeira Ergonômica Executiva",
-  precoAntes: 965.0,
-  preco: 775.0,
-  desconto: 20,
-  disponivel: true,
-  descricao:
-    "Cadeira executiva ergonômica com encosto em tela cinza, assento cinza em vinil e braços com regulagem de altura. Ideal para estudos, escritório e home office. Garantia de 06 anos pelo fabricante.",
-  imagem: `${import.meta.env.BASE_URL}fotos/9329.png`,
-},
+  // SLOT VAZIO 4
+  {
+    id: 0,
+    nome: "",
+    cor: "",
+    precoAntes: 0,
+    preco: 0,
+    desconto: 0,
+    disponivel: false,
+    descricao: "",
+    imagem: "",
+  },
 
-{
-  id: 8365,
-  nome: "Cadeira Ergonômica Executiva",
-  precoAntes: 965.0,
-  preco: 775.0,
-  desconto: 20,
-  disponivel: true,
-  descricao:
-    "Cadeira executiva ergonômica com encosto em tela preta, assento preto em vinil e braços com regulagem de altura. Modelo versátil e confortável para o dia a dia. Garantia de 06 anos pelo fabricante.",
-  imagem: `${import.meta.env.BASE_URL}fotos/8365.png`,
-},
+  // SLOT VAZIO 5
+  {
+    id: 0,
+    nome: "",
+    cor: "",
+    precoAntes: 0,
+    preco: 0,
+    desconto: 0,
+    disponivel: false,
+    descricao: "",
+    imagem: "",
+  },
 
-{
-  id: 9336,
-  nome: "Cadeira Executiva Reclinável",
-  precoAntes: 1366.0,
-  preco: 1093.0,
-  desconto: 20,
-  disponivel: true,
-  descricao:
-    "Cadeira executiva ergonômica com encosto em tela cinza, sistema de reclinação, regulagem de altura e braços ajustáveis. Mais conforto para longas horas de uso. Garantia de 06 anos pelo fabricante.",
-  imagem: `${import.meta.env.BASE_URL}fotos/9336.png`,
-},
-
-{
-  id: 83,
-  nome: "Cadeira Executiva Reclinável",
-  precoAntes: 1365.0,
-  preco: 1093.0,
-  desconto: 20,
-  disponivel: true,
-  descricao:
-    "Cadeira executiva ergonômica com encosto em tela preta, sistema de reclinação, regulagem de altura e braços ajustáveis. Conforto premium para estudos e trabalho. Garantia de 06 anos pelo fabricante.",
-  imagem: `${import.meta.env.BASE_URL}fotos/83.png`,
-},
-
-// SLOT VAZIO 1
-{
-  id: 0,
-  nome: "",
-  precoAntes: 0,
-  preco: 0,
-  desconto: 0,
-  disponivel: false,
-  descricao: "",
-  imagem: "",
-},
-
-// SLOT VAZIO 2
-{
-  id: 0,
-  nome: "",
-  precoAntes: 0,
-  preco: 0,
-  desconto: 0,
-  disponivel: false,
-  descricao: "",
-  imagem: "",
-},
-
-// SLOT VAZIO 3
-{
-  id: 0,
-  nome: "",
-  precoAntes: 0,
-  preco: 0,
-  desconto: 0,
-  disponivel: false,
-  descricao: "",
-  imagem: "",
-},
-
-// SLOT VAZIO 4
-{
-  id: 0,
-  nome: "",
-  precoAntes: 0,
-  preco: 0,
-  desconto: 0,
-  disponivel: false,
-  descricao: "",
-  imagem: "",
-},
-
-// SLOT VAZIO 5
-{
-  id: 0,
-  nome: "",
-  precoAntes: 0,
-  preco: 0,
-  desconto: 0,
-  disponivel: false,
-  descricao: "",
-  imagem: "",
-},
-
-// SLOT VAZIO 6
-{
-  id: 0,
-  nome: "",
-  precoAntes: 0,
-  preco: 0,
-  desconto: 0,
-  disponivel: false,
-  descricao: "",
-  imagem: "",
-},
-
+  // SLOT VAZIO 6
+  {
+    id: 0,
+    nome: "",
+    cor: "",
+    precoAntes: 0,
+    preco: 0,
+    desconto: 0,
+    disponivel: false,
+    descricao: "",
+    imagem: "",
+  },
 ];
 
 function App() {
