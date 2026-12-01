@@ -5,7 +5,6 @@ import Hero from "./components/Hero.jsx";
 import Catalogo from "./components/Catalogo.jsx";
 import Resumo from "./components/Resumo.jsx";
 
-const whatsappNumber = "5567996065505";
 
 
 const produtos = [
@@ -76,7 +75,7 @@ const produtos = [
     imagem: `${import.meta.env.BASE_URL}fotos/9525.png`,
   },
   {
-    id: 9518/9530,
+    id: "9518/9530",
     nome: "Mesa 1,20 m com Gaveteiro",
     cor: "",
     precoAntes: 0.0,
@@ -315,14 +314,13 @@ function App() {
   function enviarWhatsApp() {
     if (carrinho.length === 0) return;
 
-    const mensagem = gerarMensagem();
-    const url = `https://wa.me/${whatsappNumber}?text=${mensagem}`;
-    window.open(url, "_blank");
+    window.alert("Simulação de pedido — nenhum contato comercial foi realizado.\n\n" + decodeURIComponent(gerarMensagem()));
   }
 
   return (
     <div className="app">
       <Header />
+      <p role="note" style={{textAlign:'center',padding:'12px',background:'#fff3cd',color:'#333'}}>Demonstração de portfólio — preços ilustrativos, sem vendas ou pedidos reais.</p>
       <Hero />
       <Catalogo produtos={produtos} adicionar={adicionar} />
       <Resumo
