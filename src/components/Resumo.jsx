@@ -12,7 +12,7 @@ function Resumo({ carrinho, adicionar, remover, enviarWhatsApp }) {
           <p className="section-text">
             {carrinho.length === 0
               ? "Nenhum produto selecionado."
-              : "Confira os itens antes de enviar."}
+              : "Confira os itens da simulação."}
           </p>
         </div>
 
@@ -57,7 +57,7 @@ function Resumo({ carrinho, adicionar, remover, enviarWhatsApp }) {
         </div>
 
         <button className="btn btn--primary" onClick={enviarWhatsApp}>
-          Enviar pedido no WhatsApp
+          Simular pedido
         </button>
       </div>
     </section>
