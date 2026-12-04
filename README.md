@@ -1,16 +1,32 @@
-# React + Vite
+# Catálogo Equimape
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Catálogo digital de produtos Equimape para demonstrar a vitrine comercial e a experiência de navegação.
 
-Currently, two official plugins are available:
+## Demonstração e status
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+A versão pública é uma demonstração comercial. [Abrir demonstração](https://catalogo-equimape-demo.vercel.app/)
 
-## React Compiler
+## Funcionalidades
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Exploração de produtos em uma vitrine digital.
+- Exibição de imagens e informações de produtos.
 
-## Expanding the ESLint configuration
+## Tecnologias
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+React, Vite, JavaScript e Styled Components.
+
+## Como rodar
+
+```sh
+npm install
+npm run dev
+```
+
+Abra o endereço mostrado pelo Vite no terminal.
+
+## Validação
+
+```sh
+npm run lint
+npm run build
+```
